@@ -33,6 +33,6 @@ with open("README.rst") as readme, open("CHANGES.rst") as changes:
             "Programming Language :: Python :: 3.9",
             "License :: OSI Approved :: BSD License",
         ],
-        python_requires=">=3.6",
+        python_requires=">=3.8",
         include_package_data=True,
     )
